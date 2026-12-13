@@ -10,7 +10,7 @@
 
 # vxvira ! 
 
-☾ *they/them* ☽
+☾ *she/they* ☽
 
 <br>
 
