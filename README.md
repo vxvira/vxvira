@@ -39,9 +39,7 @@ i code a little
 
 ### ☁ find me ☁
 
-discord ➜ **@vxvira.**
-
-<sub>(with the period)</sub>
+discord ➜ **@vxvira.2**
 
 <br>
 
